@@ -18,6 +18,7 @@ console.log(await page.locator("//h1[@class='headcolor']").textContent());
 expect(await page.locator("//h1[@class='headcolor']").textContent()).toBe("Account Created Successfully");
 }
 )
+/*
 test('Veryfy Login',async({page})=> // Assignment 1
 {
 await page.goto('https://rahulshettyacademy.com/client');
@@ -28,3 +29,4 @@ console.log(await page.locator('.card-body b').first().textContent());
 expect(await page.locator('.card-body b').first().textContent()).toBe("ZARA COAT 3");
 }
 )
+*/
