@@ -1,0 +1,23 @@
+{
+  "name": "playwright_javascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "webutil": " npx playwright test tests/WebUtils.spec.js --headed",
+    "regression": "npx playwright test --grep \"@Web|@UI\"",
+    "web": "npx playwright test --grep @Web",
+    "ui": "npx playwright test --grep @UI"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.0.1",
+    "allure-playwright": "^3.8.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.0.0"
+  }
+}

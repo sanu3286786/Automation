@@ -1,0 +1,29 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+# Dependencies
+node_modules/
+
+# Playwright reports
+playwright-report/
+test-results/
+
+# Allure reports
+allure-report/
+allure-results/
+
+# Authentication state
+state.json
+.auth/
+
+# Environment secrets
+.env
+.env.*
+
+# Debug files
+*.log
